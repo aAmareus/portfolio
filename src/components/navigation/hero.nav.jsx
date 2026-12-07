@@ -16,15 +16,19 @@ const Hero = () => {
                     </div>
                 {/* Left side */}
                     <div className="left-col flex flex-col justify-center items-center col-span-1">
+                        <img src="/aAmareus_Github_profile.png" alt="Profile Image" className="rounded-full w-48 h-48 object-cover scale-130 grayscale-95 opacity-70" />
                         <div className="slider w-full p-5 overflow-hidden whitespace-nowrap">
                             <div className="slider-track flex w-max p-5">
-                                <span className='text-2xl font-semibold pr-5'>&nbsp;Software Developer&nbsp;&middot;&nbsp;Web Developer&nbsp;&middot;&nbsp;Fullstack&nbsp;&middot;</span>
-                                <span className='text-2xl font-semibold pr-5'>&nbsp;Software Developer&nbsp;&middot;&nbsp;Web Developer&nbsp;&middot;&nbsp;Fullstack&nbsp;&middot;</span>
+                                <span className='text-2xl font-semibold'>&nbsp;Software Developer&nbsp;&middot;&nbsp;Web Developer&nbsp;&middot;&nbsp;Fullstack&nbsp;&middot;</span>
+                                <span className='text-2xl font-semibold'>&nbsp;Software Developer&nbsp;&middot;&nbsp;Web Developer&nbsp;&middot;&nbsp;Fullstack&nbsp;&middot;</span>
                             </div>
                         </div>
                     </div>
                 {/* right side */}
-                    <div className='col-span-2'>
+                    <div className='col-span-2 flex justify-end items-end p-10 z-5'>
+                        <p className='font-mono text-justify text-gray-300 text-lg'>
+                            Welcome to my portfolio! I'm a passionate software developer with a strong focus on web development and full-stack solutions. Explore my projects, skills, and experiences as you navigate through my work.
+                        </p>
                     </div>
             </div>
         </>

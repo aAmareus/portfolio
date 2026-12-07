@@ -13,7 +13,7 @@ const AsciiBackground = () => {
         let width = 0;
         let height = 0;
 
-        const fontSize = 15;
+        const fontSize = 25;
         const characters = "01{}[]<>/\\|;:+=-*#%";
 
         // Cambia este color según tu fondo
@@ -72,7 +72,7 @@ const AsciiBackground = () => {
 
                 if (column.y - column.length * fontSize > height) {
                     column.y = -Math.random() * 200;
-                    column.speed = 0.25 + Math.random() * 0.45;
+                    column.speed = 0.25 + Math.random() * 0.15;
                 }
             });
 

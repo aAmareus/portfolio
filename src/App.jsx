@@ -1,5 +1,6 @@
 import react from 'react'
 import Hero from "./components/navigation/hero.nav.jsx"
+import TimeLapse from "./components/navigation/timelapse.nav.jsx"
 import './App.css'
 
 function App() {
@@ -16,6 +17,8 @@ function App() {
           </p>
           <a href="https://casalatina-experience.com">Casa Latina Experience</a>
           <p>Or my <a href="https://github.com/aAmareus">GitHub</a></p>
+
+          <TimeLapse />
         </div>
       </div>
     </>
