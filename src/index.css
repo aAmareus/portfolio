@@ -36,3 +36,20 @@
     transform: translateX(-50%);
   }
 }
+
+.timelapse {
+  animation: spawning 1.5s ease-out;
+}
+
+@keyframes spawning {
+  from {
+    margin-top: 100px;
+    opacity: 0;
+    scale: .8;
+  }
+  to {
+    margin-top: 0px;
+    opacity: 1;
+    scale: 1;
+  }
+}
